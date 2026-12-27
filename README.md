@@ -54,6 +54,11 @@ churn patterns and support customer retention strategies.
 
 ## Conclusion
 
+The analysis identifies customer segments with higher
+observed churn rates. These associations can support
+retention strategies but do not establish causation.
+
+
 ## Dataset Source
 
 - Dataset: IBM Telco Customer Churn
@@ -66,9 +71,6 @@ Download the CSV file into the project folder
 before running churn_analysis.py.
 
 Credit: IBM-Labs for providing the dataset.
-The analysis identifies customer segments with higher
-observed churn rates. These associations can support
-retention strategies but do not establish causation.
 
 ## Author
 Zishan Solkar
