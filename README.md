@@ -53,6 +53,19 @@ churn patterns and support customer retention strategies.
 - Evaluate pricing and retention offers.
 
 ## Conclusion
+
+## Dataset Source
+
+- Dataset: IBM Telco Customer Churn
+- Source: IBM-Labs GitHub Repository
+- Repository License: Apache 2.0
+
+[Download Original Dataset](https://github.com/IBM-Labs/telco-customer-churn-on-icp4d/blob/master/data/Telco-Customer-Churn.csv)
+
+Download the CSV file into the project folder
+before running churn_analysis.py.
+
+Credit: IBM-Labs for providing the dataset.
 The analysis identifies customer segments with higher
 observed churn rates. These associations can support
 retention strategies but do not establish causation.
